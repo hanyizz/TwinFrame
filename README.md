@@ -4,11 +4,9 @@
 
 **免费 · 无广告 · 无网络权限**
 
-![叠景中文编辑器](docs/screenshots/Editor-zh.png)
+<img width="960" height="540" alt="叠景中文编辑器" src="https://github.com/user-attachments/assets/5ea1de3e-de68-4ccc-8f8a-2e26acbc5160" />
 
 **[下载 v1.3.1 APK](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk)** · [SHA-256 校验文件](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk.sha256) · [版本说明](https://github.com/hanyizz/TwinFrame/releases/tag/v1.3.1)
-
-更多截图：[English UI](docs/screenshots/Editor-en.png) · [React to motion](docs/screenshots/Motion.png) · [Device profiles](docs/screenshots/Devices.png)
 
 > **系统要求**：Android 11 及以上（minSdk 30），需要支持动态壁纸功能的双屏设备。AYN Thor（Android 13）已实机验证；其他机型仅通过裁切计算测试。
 >
@@ -100,7 +98,7 @@ TwinFrame spans a still image or muted looping video across both screens of dual
 
 **Free · No ads · No network permission**
 
-![TwinFrame editor in English](docs/screenshots/Editor-en.png)
+<img width="960" height="540" alt="TwinFrame editor in English" src="https://github.com/user-attachments/assets/ce854465-0d8e-44a9-999e-4710681d2ea0" />
 
 **[Download v1.3.1 APK](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk)** · [SHA-256 checksum](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk.sha256) · [Release notes](https://github.com/hanyizz/TwinFrame/releases/tag/v1.3.1)
 
