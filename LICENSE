@@ -1,0 +1,53 @@
+TwinFrame (叠景) — Freeware License
+Copyright (c) 2026 Hanyi Zhang. All rights reserved.
+
+This repository distributes the official TwinFrame ("叠景") application
+package (APK) and documentation. Source code is not published.
+
+1. Free use
+Subject to this license, you may install and use the official, unmodified
+APK for personal, non-commercial purposes on devices you own or control.
+
+2. Sharing official copies
+You may share links to the official GitHub repository and redistribute
+unmodified official APK files for non-commercial purposes, provided that
+this license and the SHA-256 checksum are included and no fee is charged.
+
+3. Restrictions
+Without prior written permission from the copyright holder, you may not:
+- sell, rent, or otherwise commercially exploit the software or APK;
+- modify, adapt, translate, decompile, disassemble, reverse engineer, or
+  create derivative works from the software, except to the extent such a
+  restriction is prohibited by applicable law;
+- repackage, rebrand, or redistribute modified versions of the APK;
+- remove or alter copyright, license, or attribution notices.
+
+4. No source license
+No source code is provided. Nothing in this license grants any right to
+the source code, or to use the TwinFrame / 叠景 names or icons in a way
+that suggests endorsement, partnership, or affiliation.
+
+5. No warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY
+APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+6. Third-party names and materials
+Third-party product names, trademarks and media are the property of their
+respective owners. TwinFrame is an independent application and is not
+affiliated with, endorsed by, or sponsored by any device manufacturer or
+other application. See README.md and PRIVACY.md for details.
+
+7. Contact
+For commercial licensing, OEM preinstallation, or any other permission,
+contact the maintainer via https://github.com/hanyizz/TwinFrame/issues.
+
+---
+中文说明（中文与英文不一致时，以英文原文为准）
+
+TwinFrame（叠景）为免费专有软件，保留所有权利。你可以将官方未修改 APK 用于个人、
+非商业用途，也可以在不收费、附带本许可与 SHA-256 校验值的前提下原样转发官方
+安装包。未经版权持有人事先书面许可，不得商业使用、修改、反编译、二次打包或再
+分发修改版本；源代码未公开。软件按“现状”提供，不作任何明示或默示担保。
