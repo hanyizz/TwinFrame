@@ -14,6 +14,13 @@
 
 ## TwinFrame 和 DuoFrame 有什么区别？
 
+**同一张「云岫」，两种编辑方式。** 左图对比两款应用的上屏，右图展示 DuoFrame 如何把控件移到下屏。点击图片可放大。
+
+<p align="center">
+  <a href="docs/images/editor-comparison.png"><img src="docs/images/editor-comparison.png" width="49%" alt="左侧为 TwinFrame，上屏同时显示预览和控件。右侧为 DuoFrame，上屏专用于预览。" /></a>
+  <a href="docs/images/duoframe-editor.png"><img src="docs/images/duoframe-editor.png" width="49%" alt="DuoFrame 双屏编辑器，上屏查看构图，下屏调整缩放、转轴间距和动态响应。" /></a>
+</p>
+
 两款应用都支持双屏图片和视频壁纸、缩放、转轴间距校准、动态响应和双屏实机预览。
 
 | 功能 | 叠景 TwinFrame · 免费版 | 双景 DuoFrame · 付费版 |
@@ -23,6 +30,16 @@
 | 打开游戏时 | 壁纸始终静音 | 开启自动静音后，声音淡出，双屏回到桌面后淡入 |
 
 DuoFrame 还可为指定应用设置自动静音例外。只有这项可选功能需要 Android 的「使用情况访问」权限。
+
+<details>
+<summary>查看完整功能对比和自动静音示意图</summary>
+
+<p align="center">
+  <a href="docs/images/feature-comparison.png"><img src="docs/images/feature-comparison.png" width="49%" alt="TwinFrame 免费版与 DuoFrame 付费版的功能对照，包括编辑布局、视频原声、音量和自动静音。" /></a>
+  <a href="docs/images/duoframe-auto-mute.png"><img src="docs/images/duoframe-auto-mute.png" width="49%" alt="打开游戏时壁纸声音淡出，双屏回到桌面后淡入。可为指定应用设置例外。" /></a>
+</p>
+
+</details>
 
 **[在 Ko-fi Shop 购买 DuoFrame](https://ko-fi.com/s/f0483dc6a8)** · US$2.99 起，一次购买，无需订阅，可自愿多付。
 
@@ -118,6 +135,13 @@ Requires Android 11 or later and a handheld that supports an independent second 
 
 ### TwinFrame or DuoFrame?
 
+**Same wallpaper, two editing layouts.** The left image compares the top screens using Misty Peaks. The right shows how DuoFrame moves the controls to the lower screen. Select either image to enlarge it.
+
+<p align="center">
+  <a href="docs/images/editor-comparison.png"><img src="docs/images/editor-comparison.png" width="49%" alt="TwinFrame shows controls beside the preview. DuoFrame dedicates the top screen to the preview." /></a>
+  <a href="docs/images/duoframe-editor.png"><img src="docs/images/duoframe-editor.png" width="49%" alt="DuoFrame shows the composition above and controls for zoom, hinge gap and motion below." /></a>
+</p>
+
 Both apps support photos, video, zoom, hinge adjustment, motion effects and full-screen previews across both displays.
 
 | Feature | TwinFrame · Free Version | DuoFrame · Paid Version |
@@ -127,6 +151,16 @@ Both apps support photos, video, zoom, hinge adjustment, motion effects and full
 | When you open a game | Wallpaper stays silent | With auto-mute on, audio fades out and returns when both screens are back home |
 
 DuoFrame can keep playing sound for selected apps. Only this optional exception list needs Android’s **Usage access** permission.
+
+<details>
+<summary>View the feature comparison and auto-mute example</summary>
+
+<p align="center">
+  <a href="docs/images/feature-comparison.png"><img src="docs/images/feature-comparison.png" width="49%" alt="TwinFrame and DuoFrame compared by editor layout, video sound, volume and auto-mute options." /></a>
+  <a href="docs/images/duoframe-auto-mute.png"><img src="docs/images/duoframe-auto-mute.png" width="49%" alt="Wallpaper sound fades out when a game opens and fades back in on returning home. You can choose exceptions." /></a>
+</p>
+
+</details>
 
 **[Get DuoFrame on Ko-fi Shop](https://ko-fi.com/s/f0483dc6a8)** · One-time purchase from US$2.99. No subscription. You can pay more if you wish.
 
