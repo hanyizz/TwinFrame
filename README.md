@@ -10,41 +10,6 @@ Turn one photo or silent looping video into a continuous wallpaper for your dual
 
 Requires Android 11 or later and a handheld that supports an independent second display and live wallpapers on both screens. Try the built-in **Misty Peaks** image first.
 
-## TwinFrame or DuoFrame?
-
-**Same wallpaper, two editing layouts.** The left image compares the two editors using Misty Peaks. The right image shows DuoFrame’s controls on the lower screen. Select either image to enlarge it.
-
-<p align="center">
-  <a href="docs/images/editor-comparison.png"><img src="docs/images/editor-comparison.png" width="49%" alt="TwinFrame shows controls beside the preview. DuoFrame dedicates the top screen to the preview." /></a>
-  <a href="docs/images/duoframe-editor.png"><img src="docs/images/duoframe-editor.png" width="49%" alt="DuoFrame shows the composition above and controls for zoom, hinge gap and motion below." /></a>
-</p>
-
-Both apps support photos, video, zoom, hinge adjustment, motion effects and full-screen previews across both displays.
-
-| Feature | TwinFrame · Free Version | DuoFrame · Paid Version |
-| --- | --- | --- |
-| Editor | Preview and controls share the top screen | Preview on top, controls below |
-| Video sound | Silent looping video | Optional audio with its own volume control |
-| When you open a game | Wallpaper stays silent | With auto-mute on, audio fades out and returns when both screens are back home |
-
-DuoFrame can keep playing sound for selected apps. Only this optional exception list needs Android’s **Usage access** permission.
-
-<details>
-<summary>View the feature comparison and auto-mute example</summary>
-
-<p align="center">
-  <a href="docs/images/feature-comparison.png"><img src="docs/images/feature-comparison.png" width="49%" alt="TwinFrame and DuoFrame compared by editor layout, video sound, volume and auto-mute options." /></a>
-  <a href="docs/images/duoframe-auto-mute.png"><img src="docs/images/duoframe-auto-mute.png" width="49%" alt="Wallpaper sound fades out when a game opens and fades back in on returning home. You can choose exceptions." /></a>
-</p>
-
-</details>
-
-**[Get DuoFrame on Ko-fi Shop](https://ko-fi.com/s/f0483dc6a8)** · One-time purchase from US$2.99. No subscription. You can pay more if you wish.
-
-DuoFrame installs alongside TwinFrame. To switch, import your original media again, adjust the framing and apply the wallpaper in DuoFrame. Try TwinFrame first to check that wallpaper appears on both screens.
-
-You can also [leave a tip on Ko-fi](https://ko-fi.com/hanyizz) to support TwinFrame. A regular tip does not include a DuoFrame download.
-
 <img width="960" height="540" alt="TwinFrame editor in English" src="https://github.com/user-attachments/assets/ce854465-0d8e-44a9-999e-4710681d2ea0" />
 
 ## How to use
@@ -56,6 +21,8 @@ You can also [leave a tip on Ko-fi](https://ko-fi.com/hanyizz) to support TwinFr
 5. **Apply the wallpaper.** Tap **Apply to both screens**. Confirm in Android the first time or after switching wallpaper services. Android may preview only the top screen. Once TwinFrame is active, you can update the wallpaper directly. To switch back, reapply the wallpaper in the other app.
 
 TwinFrame follows your system language by default. Tap **中/EN** in the top right to choose English, Chinese or **Follow system**.
+
+[DuoFrame](https://ko-fi.com/s/f0483dc6a8), a separate paid app, adds lower-screen editing, video wallpaper audio with independent volume control, and auto-mute during games.
 
 ## React to motion
 
@@ -116,3 +83,5 @@ TwinFrame is proprietary freeware. All rights reserved. Personal, non-commercial
 TwinFrame is an independent app and is not affiliated with, endorsed by, or sponsored by Wallpaper Engine, Valve, Steam or any device manufacturer (including AYN, AYANEO, Retroid and ANBERNIC). Third-party names and trademarks belong to their respective owners and are used only to describe compatibility or supported hardware. Screenshots use the app's built-in Misty Peaks image.
 
 Feedback, compatibility reports and licensing enquiries: [GitHub Issues](https://github.com/hanyizz/TwinFrame/issues).
+
+[Tip the TwinFrame developer on Ko-fi](https://ko-fi.com/hanyizz) (tips do not include the paid app).
