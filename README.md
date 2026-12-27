@@ -6,7 +6,7 @@ Turn one photo or silent looping video into a continuous wallpaper for your dual
 
 **Free for personal, non-commercial use · No ads · Works offline · No root required**
 
-**[Download TwinFrame v1.3.1 APK for free](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk)** · [SHA-256 checksum](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk.sha256) · [Release notes](https://github.com/hanyizz/TwinFrame/releases/tag/v1.3.1)
+**[Download TwinFrame v1.3.1 APK for free](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk)** · [Watch the AYN Thor demo on YouTube](https://youtube.com/shorts/8NqfLeLW0xQ) · [SHA-256 checksum](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk.sha256) · [Release notes](https://github.com/hanyizz/TwinFrame/releases/tag/v1.3.1)
 
 Requires Android 11 or later and a handheld that supports an independent second display and live wallpapers on both screens. Try the built-in **Misty Peaks** image first.
 

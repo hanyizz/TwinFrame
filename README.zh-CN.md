@@ -6,7 +6,7 @@
 
 **个人非商业使用免费 · 无广告 · 离线运行 · 无需 Root**
 
-**[免费下载 TwinFrame v1.3.1 APK](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk)** · [SHA-256 校验文件](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk.sha256) · [版本说明](https://github.com/hanyizz/TwinFrame/releases/tag/v1.3.1)
+**[免费下载 TwinFrame v1.3.1 APK](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk)** · [在 YouTube 观看 AYN Thor 实机演示](https://youtube.com/shorts/8NqfLeLW0xQ) · [SHA-256 校验文件](https://github.com/hanyizz/TwinFrame/releases/download/v1.3.1/TwinFrame-1.3.1.apk.sha256) · [版本说明](https://github.com/hanyizz/TwinFrame/releases/tag/v1.3.1)
 
 需要 Android 11 及以上版本，且系统支持副屏独立显示和双屏动态壁纸。建议先用内置图片「云岫」在自己的掌机上试用。
 
