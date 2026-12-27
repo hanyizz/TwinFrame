@@ -10,41 +10,6 @@
 
 需要 Android 11 及以上版本，且系统支持副屏独立显示和双屏动态壁纸。建议先用内置图片「云岫」在自己的掌机上试用。
 
-## TwinFrame 和 DuoFrame 有什么区别？
-
-**同一张「云岫」，两种编辑方式。** 左图对比两款应用的上屏，右图展示 DuoFrame 如何把控件移到下屏。点击图片可放大。
-
-<p align="center">
-  <a href="docs/images/editor-comparison.png"><img src="docs/images/editor-comparison.png" width="49%" alt="左侧为 TwinFrame，上屏同时显示预览和控件。右侧为 DuoFrame，上屏专用于预览。" /></a>
-  <a href="docs/images/duoframe-editor.png"><img src="docs/images/duoframe-editor.png" width="49%" alt="DuoFrame 双屏编辑器，上屏查看构图，下屏调整缩放、转轴间距和动态响应。" /></a>
-</p>
-
-两款应用都支持双屏图片和视频壁纸、缩放、转轴间距校准、动态响应和双屏实机预览。
-
-| 功能 | 叠景 TwinFrame · 免费版 | 双景 DuoFrame · 付费版 |
-| --- | --- | --- |
-| 编辑时 | 上屏同时显示预览和控件 | 上屏看构图，下屏调参数 |
-| 视频声音 | 静音循环 | 可播放原声，单独调节壁纸音量 |
-| 打开游戏时 | 壁纸始终静音 | 开启自动静音后，声音淡出，双屏回到桌面后淡入 |
-
-DuoFrame 还可为指定应用设置自动静音例外。只有这项可选功能需要 Android 的「使用情况访问」权限。
-
-<details>
-<summary>查看完整功能对比和自动静音示意图</summary>
-
-<p align="center">
-  <a href="docs/images/feature-comparison.png"><img src="docs/images/feature-comparison.png" width="49%" alt="TwinFrame 免费版与 DuoFrame 付费版的功能对照，包括编辑布局、视频原声、音量和自动静音。" /></a>
-  <a href="docs/images/duoframe-auto-mute.png"><img src="docs/images/duoframe-auto-mute.png" width="49%" alt="打开游戏时壁纸声音淡出，双屏回到桌面后淡入。可为指定应用设置例外。" /></a>
-</p>
-
-</details>
-
-**[在 Ko-fi Shop 购买 DuoFrame](https://ko-fi.com/s/f0483dc6a8)** · US$2.99 起，一次购买，无需订阅，可自愿多付。
-
-DuoFrame 是独立应用，可与 TwinFrame 同时安装。切换时需要重新导入原素材、调整构图并应用壁纸。购买前建议先用免费版确认双屏显示正常。
-
-如果只想支持 TwinFrame 的开发，可以[在 Ko-fi 自愿打赏](https://ko-fi.com/hanyizz)。普通打赏不包含 DuoFrame 下载。
-
 <img width="960" height="540" alt="叠景中文编辑器" src="https://github.com/user-attachments/assets/5ea1de3e-de68-4ccc-8f8a-2e26acbc5160" />
 
 ## 如何使用
@@ -56,6 +21,8 @@ DuoFrame 是独立应用，可与 TwinFrame 同时安装。切换时需要重新
 5. **应用壁纸。** 点「应用到双屏」。首次使用或切换壁纸服务后，在 Android 系统页面确认「设置壁纸」。系统预览可能只显示上屏。叠景已启用时可直接更新。要换回其他动态壁纸，请在对应应用中重新应用。
 
 首次启动跟随系统语言。点右上角「中/EN」可选择「跟随系统」、中文或英文。
+
+独立付费应用[双景 DuoFrame](https://ko-fi.com/s/f0483dc6a8) 支持下屏编辑、视频壁纸原声、独立音量调节和游戏时自动静音。
 
 ## 动态响应
 
@@ -116,3 +83,5 @@ TwinFrame（叠景）是免费专有软件，保留所有权利。允许个人�
 叠景为独立应用，与 Wallpaper Engine、Valve、Steam 及任何设备厂商（包括 AYN、AYANEO、Retroid、ANBERNIC）均无关联，也未获其背书或赞助。文中出现的第三方名称与商标归各自权利人所有，仅用于说明兼容性或适用机型；截图中的界面使用应用内置图片「云岫」。
 
 问题反馈、兼容性报告或授权咨询请通过 [GitHub Issues](https://github.com/hanyizz/TwinFrame/issues) 联系。
+
+[在 Ko-fi 打赏支持 TwinFrame](https://ko-fi.com/hanyizz)（不含付费应用）。
